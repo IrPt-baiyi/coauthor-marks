@@ -1,0 +1,4 @@
+interface:
+  display_name: "共笔标注"
+  short_description: "用四种底色和三种下划线区分你我的贡献、确认状态和审阅重点"
+  default_prompt: "请用 $coauthor-marks 根据我们的对话标注这份稿件，指出需要我确认的地方。"

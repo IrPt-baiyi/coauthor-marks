@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>共笔标注 · 街角读书会</title>
+<style>
+*{box-sizing:border-box;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+body{margin:0;background:#f5f4ef;color:#192e39;font:16px/1.8 system-ui,"Microsoft YaHei",sans-serif}
+main{max-width:760px;margin:6vh auto;padding:clamp(22px,6vw,64px);background:white;border-top:5px solid #195750}
+header{color:#195750;font-weight:700;letter-spacing:.16em}
+h1{font-size:clamp(26px,5vw,36px);margin:.4em 0}
+section{display:flex;flex-wrap:wrap;gap:10px 14px;font-size:14px;margin:12px 0}
+span{border-radius:4px;padding:.12em .2em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.proposed{background:#C6F3D2}.direct{background:#E4CEFF}.accepted{background:#90C4FF}.expanded{background:#DDF3FF}
+.review,.ai,.human{text-decoration-line:underline;text-decoration-thickness:1.6px;text-underline-offset:.25em;text-decoration-skip-ink:none}
+.review{text-decoration-style:dashed}.ai{text-decoration-style:wavy}.human{text-decoration-style:double}
+article{border-top:1px solid #d9dfdd;margin:30px 0;padding-top:14px;font-size:20px;line-height:2.2}
+aside{border-left:3px solid #195750;padding:12px 18px;background:#f1f7f5}
+@media print{main{margin:0}body{background:white}}
+</style>
+<main>
+<header>共笔标注</header>
+<h1>街角读书会</h1>
+<section aria-label="来源和确认状态">
+<span class="proposed">你提出</span><span class="direct">你直接提到并确认</span><span class="accepted">你确认</span><span class="expanded">我扩写</span>
+</section>
+<section aria-label="重点和亮点">
+<span class="review">请重点查看或确认</span><span class="ai">我对自己满意的部分</span><span class="human">我欣赏你的部分</span>
+</section>
+<article>
+<p><span class="direct">首场定在周六下午。</span><span class="accepted">地点选在街角书店。</span></p>
+<p><span class="proposed human">每人带来一本舍不得送人的书，</span><span class="expanded ai">只读一段让自己舍不得的文字。</span><span class="expanded review">每人限时三分钟。</span></p>
+</article>
+<aside><strong>请确认</strong>　每人三分钟是否够用？需要另留讨论时间吗？</aside>
+</main>
+</html>
